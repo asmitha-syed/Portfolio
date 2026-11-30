@@ -1,0 +1,617 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Asmitha Banu S A</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Sora:wght@600;700;800&display=swap">
+<style>
+/* Layout: dark portfolio home. Every module sits in the top nav with a Hire Me button on the right; hero has intro, role, socials, a stats panel and a round monogram on the right. Single dark theme by design. */
+:root {
+  --ink: #131B2B; --slate: #2F4A63; --sky: #5B91A3; --mint: #CFEAE0;
+  --bg: #131B2B; --bg-alt: #161F32; --surface: #1A2539;
+  --fg: #CFEAE0; --muted: #94AEB8; --accent: #5B91A3; --on-accent: #131B2B;
+  --line: rgba(91, 145, 163, .28); --accent-soft: rgba(91, 145, 163, .14);
+  --sev-crit: #CFEAE0; --sev-high: #5B91A3; --sev-other: #2F4A63;
+  --font-display: "Sora", "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; background: var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 1rem/1.65 var(--font-body); -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.wrap {
+  width: 100%; max-width: 1200px; margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* Top bar with all modules */
+.site-header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; padding-block: .85rem; }
+.brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; min-width: 0; }
+.logo { flex: none; width: 42px; height: 42px; border-radius: 10px; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; font: 800 1.05rem/1 var(--font-display); letter-spacing: -.02em; }
+.brand-name { font: 700 1.1rem/1.1 var(--font-display); letter-spacing: .02em; text-transform: uppercase; white-space: nowrap; }
+.site-nav { flex: 1; display: flex; justify-content: center; }
+.nav-list { display: flex; align-items: center; gap: .15rem; }
+.nav-list a { display: block; padding: .5rem .8rem; border-radius: 8px; font-weight: 500; font-size: .92rem; color: var(--muted); text-decoration: none; transition: color .15s, background .15s; }
+.nav-list a:hover { color: var(--fg); background: var(--accent-soft); }
+.nav-list a.active { color: var(--accent); background: var(--accent-soft); }
+.bar-actions { display: flex; align-items: center; gap: .6rem; margin-left: auto; }
+.btn-hire { display: inline-block; padding: .6rem 1.3rem; border-radius: 8px; background: var(--accent); color: var(--on-accent); font-weight: 600; font-size: .92rem; text-decoration: none; transition: filter .15s; }
+.btn-hire:hover { filter: brightness(1.12); }
+.menu-btn { display: none; font: 600 .9rem var(--font-body); color: var(--fg); background: transparent; border: 1px solid var(--line); border-radius: 8px; padding: .55rem .9rem; cursor: pointer; }
+
+/* Hero */
+.hero { background: radial-gradient(45% 60% at 18% 45%, rgba(91, 145, 163, .16), transparent 70%), radial-gradient(40% 60% at 85% 60%, rgba(47, 74, 99, .55), transparent 70%); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 3rem; align-items: center; padding-block: 4.5rem 5rem; }
+.hi { color: var(--muted); font-size: 1.15rem; }
+h1 { margin-top: .25rem; }
+h1 .name { display: block; font: 600 clamp(1.5rem, 2.8vw, 2rem)/1.2 var(--font-display); }
+h1 .role { display: block; margin-top: .6rem; font: 800 clamp(2.7rem, 6vw, 4.9rem)/1.02 var(--font-display); letter-spacing: -.03em; color: var(--accent); text-wrap: balance; }
+.meta-line { margin-top: 1.1rem; font: 500 .74rem/1.5 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.lede { max-width: 34rem; margin-top: 1.25rem; font-size: 1.05rem; }
+.socials { display: flex; gap: .75rem; margin-top: 1.5rem; }
+.social { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; font: 600 .82rem var(--font-display); text-decoration: none; background: var(--surface); transition: border-color .15s, color .15s; }
+.social:hover { border-color: var(--accent); color: var(--accent); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: .85rem 1.7rem; border-radius: 8px; font: 600 1rem var(--font-body); text-decoration: none; border: 1.5px solid transparent; cursor: pointer; transition: transform .15s, filter .15s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-primary { background: var(--accent); color: var(--on-accent); }
+.btn-primary:hover { filter: brightness(1.12); }
+.btn-outline { border-color: var(--mint); color: var(--fg); background: transparent; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin-top: 2.5rem; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.stat { background: var(--surface); padding: 1.1rem 1rem; }
+.stat .num { display: block; font: 700 1.55rem/1.1 var(--font-display); letter-spacing: -.02em; color: var(--accent); }
+.stat .label { display: block; margin-top: .35rem; font-size: .85rem; line-height: 1.35; font-weight: 500; }
+
+/* Hero visual */
+.orbit-wrap { position: relative; width: 100%; max-width: 460px; margin-inline: auto; }
+.orbit { position: relative; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 50% 38%, #22324A 0%, var(--surface) 62%, var(--bg-alt) 100%); border: 1px solid var(--line); overflow: hidden; }
+.orbit svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.orbit .ring { fill: none; stroke: var(--sky); stroke-opacity: .28; }
+.orbit .ring.dash { stroke-dasharray: 3 7; stroke-opacity: .4; }
+.orbit .node { fill: var(--mint); }
+.orbit .halo { fill: var(--sky); fill-opacity: .3; }
+.initials { position: absolute; inset: 0; display: grid; place-items: center; font: 800 clamp(4rem, 11vw, 6.5rem)/1 var(--font-display); letter-spacing: -.04em; color: var(--fg); }
+.badges { position: absolute; inset: 0; pointer-events: none; }
+.badge { position: absolute; max-width: 10.5rem; padding: .6rem .85rem; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; font-size: .78rem; line-height: 1.35; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .7); }
+.badge strong { display: block; font: 700 1rem/1.2 var(--font-display); color: var(--accent); }
+.badge.b1 { top: 6%; right: 0; }
+.badge.b2 { top: 66%; left: 0; }
+.badge.b3 { bottom: 4%; right: 2%; }
+
+/* Sections */
+.section { padding-block: 5rem; }
+.section.alt { background: var(--bg-alt); }
+.section-head { max-width: 40rem; margin-bottom: 2.5rem; }
+.eyebrow { font: 500 .75rem/1.3 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+h2 { font: 700 clamp(1.8rem, 3.4vw, 2.6rem)/1.12 var(--font-display); letter-spacing: -.02em; margin-top: .75rem; text-wrap: balance; }
+h3 { font: 700 1.15rem/1.3 var(--font-display); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem; }
+.mono-label { font: 500 .72rem/1.35 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.three-col { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.card h3 { margin-top: .6rem; }
+.org { color: var(--muted); font-size: .95rem; margin-top: .2rem; }
+.card-body { margin-top: .9rem; font-size: .96rem; }
+.bullets { display: grid; gap: .6rem; margin-top: 1rem; font-size: .96rem; }
+.bullets li { position: relative; padding-left: 1.1rem; }
+.bullets li::before { content: ""; position: absolute; left: 0; top: .68em; width: 6px; height: 6px; border-radius: 2px; background: var(--accent); }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.chip { padding: .3rem .75rem; border: 1px solid var(--line); border-radius: 999px; font-size: .86rem; background: var(--bg); }
+.tag { display: inline-block; padding: .2rem .6rem; border-radius: 4px; background: var(--accent); color: var(--on-accent); font: 500 .68rem/1.3 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+.card-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem; }
+
+/* About */
+.about-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: 3rem; }
+.about-text { display: grid; gap: 1.1rem; max-width: 38rem; font-size: 1.05rem; }
+.facts { display: grid; align-content: start; }
+.facts div { display: grid; gap: .15rem; padding-block: .9rem; border-top: 1px solid var(--line); }
+.facts div:last-child { border-bottom: 1px solid var(--line); }
+.facts dd { font-weight: 500; }
+
+/* Skills */
+.skills-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1rem; }
+.skills-grid .card { grid-column: span 2; }
+.skills-grid .card.wide { grid-column: span 3; }
+.skills-grid .card h3 { margin-top: 0; }
+
+/* Projects */
+.project { display: flex; flex-direction: column; }
+.project .mono-label { color: var(--accent); }
+.metric { margin-top: auto; padding-top: 1.25rem; }
+.metric-box { border-top: 1px solid var(--line); padding-top: 1rem; margin-top: 1.25rem; }
+.metric-value { font: 700 1.8rem/1.1 var(--font-display); letter-spacing: -.02em; color: var(--accent); }
+.metric-note { color: var(--muted); font-size: .88rem; margin-top: .25rem; }
+.sev-bar { display: flex; height: 10px; border-radius: 3px; overflow: hidden; gap: 2px; margin-top: .8rem; }
+.sev-bar span { display: block; height: 100%; }
+.sev-legend { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-top: .6rem; font-size: .8rem; color: var(--muted); }
+.sev-legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: .4rem; border: 1px solid var(--line); }
+
+/* Certifications */
+.cert h3 { font-size: 1.02rem; }
+.cert .detail { margin-top: .6rem; color: var(--muted); font-size: .9rem; }
+
+/* Contact */
+.contact { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: clamp(1.5rem, 4vw, 3rem); display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 3rem; background-image: radial-gradient(60% 80% at 100% 0%, rgba(91, 145, 163, .18), transparent 70%); }
+.contact p { margin-top: 1rem; color: var(--muted); max-width: 26rem; }
+.contact-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .25rem 1rem; align-items: center; padding-block: 1rem; border-top: 1px solid var(--line); }
+.contact-row:last-child { border-bottom: 1px solid var(--line); }
+.contact-row .mono-label { grid-column: 1 / -1; }
+.contact-row .value { min-width: 0; overflow-wrap: anywhere; font-weight: 500; }
+.btn-sm { padding: .5rem 1rem; font: 600 .88rem var(--font-body); border: 1px solid var(--accent); color: var(--accent); background: transparent; border-radius: 8px; text-decoration: none; cursor: pointer; }
+.btn-sm:hover { background: var(--accent); color: var(--on-accent); }
+
+.site-footer { padding-block: 2rem; border-top: 1px solid var(--line); }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; }
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .menu-btn { display: inline-block; }
+  .site-nav { order: 3; flex-basis: 100%; display: none; }
+  .site-nav.open { display: block; }
+  .nav-list { flex-direction: column; align-items: stretch; padding-bottom: .5rem; }
+  .nav-list a { padding: .7rem .9rem; }
+}
+@media (max-width: 960px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 3rem; padding-block: 2.5rem 3.5rem; }
+  .about-grid, .contact { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .skills-grid .card, .skills-grid .card.wide { grid-column: span 1; }
+  .skills-grid .card.wide:last-child { grid-column: 1 / -1; }
+  .three-col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .section { padding-block: 3.5rem; }
+}
+@media (max-width: 720px) {
+  .two-col, .three-col { grid-template-columns: minmax(0, 1fr); }
+  .skills-grid { grid-template-columns: minmax(0, 1fr); }
+  .skills-grid .card.wide:last-child { grid-column: auto; }
+}
+@media (max-width: 560px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brand-name { font-size: .95rem; }
+  .badges { position: static; display: grid; gap: .5rem; margin-top: 1rem; }
+  .badge { position: static; max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .nav-list a, .social { transition: none; }
+  .btn:hover { transform: none; }
+}
+</style>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="Asmitha Banu, home">
+      <span class="logo" aria-hidden="true">AB</span>
+      <span class="brand-name">Asmitha Banu</span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#education">Education</a></li>
+      </ul>
+    </nav>
+    <div class="bar-actions">
+      <a class="btn-hire" href="#contact">Hire Me</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="hi">Hi, I am</p>
+        <h1><span class="name">Asmitha Banu S A</span><span class="role">Software Engineer</span></h1>
+        <p class="meta-line">MCA candidate · AI &amp; Cybersecurity · Tiruchirappalli</p>
+        <p class="lede">MCA candidate with an 86.18% aggregate and hands-on internship experience in AI/ML and cybersecurity. I build predictive Streamlit applications and assess web applications for vulnerabilities in virtual labs.</p>
+        <div class="socials">
+          <a class="social" href="https://www.linkedin.com/in/asmitha-banu-s-a-0aa021379" target="_blank" rel="noopener" aria-label="LinkedIn profile">in</a>
+          <a class="social" href="https://github.com/asmitha-syed" target="_blank" rel="noopener" aria-label="GitHub profile">Git</a>
+          <a class="social" href="#contact" aria-label="Email and phone">@</a>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact">Hire Me</a>
+          <a class="btn btn-outline" href="#projects">See my projects</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="num">86.18%</span><span class="label">MCA average, Sem I–III</span></div>
+          <div class="stat"><span class="num">2</span><span class="label">Internships</span></div>
+          <div class="stat"><span class="num">4</span><span class="label">Projects</span></div>
+          <div class="stat"><span class="num">6</span><span class="label">Certifications</span></div>
+        </div>
+      </div>
+
+      <div class="orbit-wrap">
+        <div class="orbit">
+          <svg viewBox="0 0 400 400" aria-hidden="true">
+            <circle class="ring" cx="200" cy="200" r="72"/>
+            <circle class="ring dash" cx="200" cy="200" r="118"/>
+            <circle class="ring" cx="200" cy="200" r="162"/>
+            <circle class="ring dash" cx="200" cy="200" r="196"/>
+            <circle class="halo" cx="318" cy="120" r="13"/>
+            <circle class="node" cx="318" cy="120" r="5"/>
+            <circle class="node" cx="82" cy="236" r="4"/>
+            <circle class="node" cx="262" cy="352" r="3.5"/>
+            <circle class="node" cx="130" cy="62" r="3"/>
+          </svg>
+          <div class="initials" aria-hidden="true">AB</div>
+        </div>
+        <div class="badges">
+          <div class="badge b1"><strong>AI/ML Intern</strong>V Dart, Nov 2026 to present</div>
+          <div class="badge b2"><strong>97.78%</strong>Phishing detection test accuracy</div>
+          <div class="badge b3"><strong>Fortinet</strong>Certified Associate in Cybersecurity</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2>Build it, then test how it breaks</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I am a final-year MCA student at Jamal Mohamed College, Tiruchirappalli, looking for a Software Engineer role in an IT company. My average across Semesters I–III is 86.18%.</p>
+          <p>At V Dart I am building an AI and OCR web app that extracts property records and verifies them against government portals. Before that I completed a cybersecurity internship at CyberHeals.</p>
+          <p>My projects are Python and Streamlit applications for grade prediction and phishing email detection, plus vulnerability assessments in virtual labs with Nessus, Metasploit and Kali Linux. I want to bring both habits to an engineering team: build the feature, then check how it can fail.</p>
+        </div>
+        <dl class="facts">
+          <div><dt class="mono-label">Based in</dt><dd>Tiruchirappalli, Tamil Nadu</dd></div>
+          <div><dt class="mono-label">Studying</dt><dd>MCA, expected 2027</dd></div>
+          <div><dt class="mono-label">Right now</dt><dd>AI/ML intern at V Dart</dd></div>
+          <div><dt class="mono-label">Looking for</dt><dd>Software Engineer role at an IT company</dd></div>
+          <div><dt class="mono-label">Languages</dt><dd>Tamil, English</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Skills</span>
+        <h2>Tools I work with</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Programming</h3>
+          <ul class="chips"><li class="chip">Python</li></ul>
+        </div>
+        <div class="card">
+          <h3>Machine learning</h3>
+          <ul class="chips">
+            <li class="chip">Machine Learning</li><li class="chip">Regression</li><li class="chip">Classification</li><li class="chip">Random Forest</li><li class="chip">Gradient Boosting</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Data and app development</h3>
+          <ul class="chips">
+            <li class="chip">Pandas</li><li class="chip">NumPy</li><li class="chip">Matplotlib</li><li class="chip">Streamlit</li>
+          </ul>
+        </div>
+        <div class="card wide">
+          <h3>Cybersecurity</h3>
+          <ul class="chips">
+            <li class="chip">Networking Fundamentals</li><li class="chip">Vulnerability Assessment</li><li class="chip">Penetration Testing</li><li class="chip">Web Application Security</li>
+          </ul>
+        </div>
+        <div class="card wide">
+          <h3>Tools</h3>
+          <ul class="chips">
+            <li class="chip">Kali Linux</li><li class="chip">Nessus Essentials</li><li class="chip">Metasploit Framework</li><li class="chip">DVWA</li><li class="chip">Hydra</li><li class="chip">Oracle VirtualBox</li><li class="chip">VS Code</li><li class="chip">Git</li><li class="chip">GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Experience</span>
+        <h2>Internships</h2>
+      </div>
+      <div class="two-col">
+        <article class="card">
+          <div class="card-meta"><span class="tag">Current</span><span class="mono-label">Nov 2026 – Present</span></div>
+          <h3>AI/ML Intern</h3>
+          <p class="org">V Dart, Tiruchirappalli</p>
+          <ul class="bullets">
+            <li>Developing an AI/OCR web app to extract and verify property records against government portals.</li>
+            <li>Building Maker–Checker approval workflows, discrepancy flagging and automated PDF report generation.</li>
+          </ul>
+          <p class="mono-label" style="margin-top:1.25rem">Verified against</p>
+          <ul class="chips" style="margin-top:.5rem"><li class="chip">TNREGINET</li><li class="chip">CERSAI</li><li class="chip">eCourts</li></ul>
+        </article>
+        <article class="card">
+          <div class="card-meta"><span class="mono-label">May 2026 · 1 month</span></div>
+          <h3>Cybersecurity Intern</h3>
+          <p class="org">CyberHeals, Tiruchirappalli</p>
+          <ul class="bullets">
+            <li>Completed internship training in cybersecurity and networking fundamentals, Linux and Kali Linux, and vulnerability assessment and penetration-testing concepts.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Projects</span>
+        <h2>Selected projects</h2>
+      </div>
+      <div class="two-col">
+        <article class="card project">
+          <span class="mono-label">Machine learning</span>
+          <h3>Student Grade Prediction System</h3>
+          <ul class="bullets">
+            <li>Engineered an end-to-end web application in Python and Streamlit to predict student grades.</li>
+            <li>Compared Random Forest and Gradient Boosting regressors using MAE, RMSE and R² metrics.</li>
+          </ul>
+          <div class="metric">
+            <ul class="chips" style="margin-top:0"><li class="chip">Python</li><li class="chip">Pandas</li><li class="chip">NumPy</li><li class="chip">Streamlit</li></ul>
+            <div class="metric-box">
+              <div class="metric-value">MAE · RMSE · R²</div>
+              <p class="metric-note">Metrics used to compare the two regressors</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project">
+          <span class="mono-label">NLP and cybersecurity</span>
+          <h3>AI-Based Phishing Email Detection System</h3>
+          <ul class="bullets">
+            <li>Built and deployed an NLP-based phishing detection web app using Python and Streamlit.</li>
+            <li>Reached 97.78% test accuracy on preprocessed email datasets.</li>
+          </ul>
+          <div class="metric">
+            <ul class="chips" style="margin-top:0"><li class="chip">Python</li><li class="chip">Pandas</li><li class="chip">NumPy</li><li class="chip">Streamlit</li></ul>
+            <div class="metric-box">
+              <div class="metric-value">97.78%</div>
+              <p class="metric-note">Test accuracy on preprocessed email datasets</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project">
+          <span class="mono-label">Cybersecurity lab</span>
+          <h3>Metasploitable 2: Vulnerability Assessment and Penetration Testing</h3>
+          <ul class="bullets">
+            <li>Identified 69 vulnerabilities, including 6 Critical and 3 High, through vulnerability scanning.</li>
+            <li>Manually verified selected critical findings and documented remediation.</li>
+          </ul>
+          <div class="metric">
+            <ul class="chips" style="margin-top:0"><li class="chip">Nessus Essentials</li><li class="chip">Metasploit</li><li class="chip">VirtualBox</li></ul>
+            <div class="metric-box">
+              <div class="metric-value">69 findings</div>
+              <p class="metric-note">Vulnerabilities identified by scanning</p>
+              <div class="sev-bar" role="img" aria-label="69 vulnerabilities: 6 critical, 3 high, 60 other">
+                <span style="flex:6;background:var(--sev-crit)"></span>
+                <span style="flex:3;background:var(--sev-high)"></span>
+                <span style="flex:60;background:var(--sev-other)"></span>
+              </div>
+              <div class="sev-legend">
+                <span><i style="background:var(--sev-crit)"></i>6 Critical</span>
+                <span><i style="background:var(--sev-high)"></i>3 High</span>
+                <span><i style="background:var(--sev-other)"></i>60 Other</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project">
+          <span class="mono-label">Cybersecurity lab</span>
+          <h3>DVWA: Web Application Security Testing</h3>
+          <ul class="bullets">
+            <li>Tested 13 web application vulnerability categories across multiple security levels.</li>
+            <li>Documented proof-of-concept findings, including SQL Injection, XSS and Command Injection.</li>
+          </ul>
+          <div class="metric">
+            <ul class="chips" style="margin-top:0"><li class="chip">Kali Linux</li><li class="chip">DVWA</li><li class="chip">Python</li><li class="chip">Hydra</li></ul>
+            <div class="metric-box">
+              <div class="metric-value">13 categories</div>
+              <p class="metric-note">Vulnerability categories tested across multiple security levels</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="certifications">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Certifications</span>
+        <h2>Certifications and technical training</h2>
+      </div>
+      <div class="three-col">
+        <article class="card cert">
+          <span class="mono-label">Fortinet</span>
+          <h3>Fortinet Certified Associate in Cybersecurity</h3>
+          <p class="detail">May 2026, valid through May 2028</p>
+        </article>
+        <article class="card cert">
+          <span class="mono-label">Fortinet</span>
+          <h3>Fortinet Certified Fundamentals in Cybersecurity</h3>
+          <p class="detail">May 2026, valid through May 2028</p>
+        </article>
+        <article class="card cert">
+          <span class="mono-label">Reliance Foundation Skilling Academy / Skill India Digital Hub</span>
+          <h3>Cyber Security Associate Certification Programme</h3>
+          <p class="detail">180 hours</p>
+        </article>
+        <article class="card cert">
+          <span class="mono-label">Cisco</span>
+          <h3>Cybersecurity Fundamentals</h3>
+        </article>
+        <article class="card cert">
+          <span class="mono-label">NPTEL</span>
+          <h3>Python for Data Science</h3>
+        </article>
+        <article class="card cert">
+          <span class="mono-label">TryHackMe</span>
+          <h3>Pre Security Learning Path</h3>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="achievements">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Achievements</span>
+        <h2>Research and leadership</h2>
+      </div>
+      <div class="two-col">
+        <article class="card">
+          <div class="card-meta"><span class="mono-label">Paper presentation · 17 Dec 2025</span></div>
+          <h3>A Comprehensive Review of AI-Based Intrusion Detection Systems</h3>
+          <p class="org">Holy Cross College and Jamal Mohamed College, Tiruchirappalli</p>
+        </article>
+        <article class="card">
+          <div class="card-meta"><span class="mono-label">Technical event · IT-CONNECT 2K26</span></div>
+          <h3>Head of TerraCode</h3>
+          <p class="org">Technical programming event</p>
+          <p class="card-body">Officially appointed head of the event. Led coordination of theory-based questions and coding challenges in C, C++, Java and Python.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="education">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Education</span>
+        <h2>Academic background</h2>
+      </div>
+      <div class="three-col">
+        <article class="card">
+          <span class="mono-label">Expected 2027</span>
+          <h3>Master of Computer Applications (MCA)</h3>
+          <p class="org">Jamal Mohamed College, Tiruchirappalli</p>
+          <p class="card-body">Average of completed Semesters I–III: 86.18%</p>
+        </article>
+        <article class="card">
+          <span class="mono-label">2025</span>
+          <h3>B.Sc. Computer Science</h3>
+          <p class="org">Jamal Mohamed College, Tiruchirappalli</p>
+          <p class="card-body">Percentage: 81.5%</p>
+        </article>
+        <article class="card">
+          <span class="mono-label">Languages</span>
+          <h3>Tamil and English</h3>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h2>Open to Software Engineer roles</h2>
+          <p>I am finishing my MCA and looking for a Software Engineer role at an IT company. Email is the quickest way to reach me.</p>
+        </div>
+        <div>
+          <div class="contact-row">
+            <span class="mono-label">Email</span>
+            <span class="value" id="val-email">asmithabanu12@gmail.com</span>
+            <button class="btn-sm copy-btn" type="button" data-target="val-email">Copy</button>
+          </div>
+          <div class="contact-row">
+            <span class="mono-label">Phone</span>
+            <span class="value" id="val-phone">9790437666</span>
+            <button class="btn-sm copy-btn" type="button" data-target="val-phone">Copy</button>
+          </div>
+          <div class="contact-row">
+            <span class="mono-label">LinkedIn</span>
+            <span class="value">linkedin.com/in/asmitha-banu-s-a-0aa021379</span>
+            <a class="btn-sm" href="https://www.linkedin.com/in/asmitha-banu-s-a-0aa021379" target="_blank" rel="noopener">Open</a>
+          </div>
+          <div class="contact-row">
+            <span class="mono-label">GitHub</span>
+            <span class="value">github.com/asmitha-syed</span>
+            <a class="btn-sm" href="https://github.com/asmitha-syed" target="_blank" rel="noopener">Open</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="mono-label">Asmitha Banu S A · MCA · Tiruchirappalli</span>
+    <span class="mono-label">Software Engineer · AI &amp; Cybersecurity</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var menuBtn = document.getElementById('menu-btn');
+  var nav = document.getElementById('site-nav');
+  menuBtn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+  });
+
+  // Highlight the nav link of the section in view
+  var links = {};
+  Array.prototype.forEach.call(document.querySelectorAll('.nav-list a'), function (a) {
+    links[a.getAttribute('href').slice(1)] = a;
+  });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        Object.keys(links).forEach(function (k) { links[k].classList.remove('active'); });
+        if (links[en.target.id]) links[en.target.id].classList.add('active');
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    Array.prototype.forEach.call(document.querySelectorAll('main section[id]'), function (s) { io.observe(s); });
+  }
+
+  // Copy buttons with a select-text fallback
+  Array.prototype.forEach.call(document.querySelectorAll('.copy-btn'), function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-target'));
+      var text = el.textContent.trim();
+      function done() { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1600); }
+      function fallback() {
+        var r = document.createRange(); r.selectNodeContents(el);
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        btn.textContent = 'Selected'; setTimeout(function () { btn.textContent = 'Copy'; }, 1600);
+      }
+      try {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } catch (err) { fallback(); }
+    });
+  });
+})();
+</script>
+
+</body></html>
